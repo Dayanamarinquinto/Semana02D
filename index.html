@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dulce Encanto | Pastelería</title>
+
+    <!-- TIPOGRAFÍAS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* ESTILOS GENERALES */
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff5fb;
+            color: #55405f;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background: linear-gradient(135deg, #e8d5f5, #f8d8e9);
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 65px;
+            color: #70458b;
+            margin: 0;
+        }
+
+        header h2 {
+            font-family: 'Playfair Display', serif;
+            color: #875e91;
+            font-size: 22px;
+            font-weight: normal;
+        }
+
+        header h3 {
+            font-family: 'Poppins', sans-serif;
+            color: #70458b;
+            font-size: 14px;
+        }
+
+        /* MENÚ */
+
+        nav {
+            background-color: #f4cce1;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #70458b;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #bd6d9c;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        main {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .bienvenida {
+            background-color: white;
+            padding: 35px;
+            border-radius: 20px;
+            max-width: 750px;
+            margin: auto;
+            box-shadow: 0 5px 15px #e8d5eb;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #87519a;
+        }
+
+        p {
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #66536b;
+        }
+
+        /* PRODUCTOS */
+
+        .productos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .producto {
+            background-color: #f5e5f7;
+            padding: 25px;
+            width: 200px;
+            border-radius: 18px;
+            box-shadow: 0 4px 10px #e8d5eb;
+            transition: 0.3s;
+        }
+
+        .producto:hover {
+            transform: translateY(-5px);
+        }
+
+        .producto h3 {
+            font-family: 'Playfair Display', serif;
+            color: #87519a;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background-color: #b99acb;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            color: white;
+        }
+
+        /* ADAPTACIÓN A CELULARES */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 48px;
+            }
+
+            nav a {
+                margin: 7px;
+                font-size: 13px;
+            }
+
+            .bienvenida {
+                padding: 20px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+
+    <header>
+
+        <h1>🧁 Dulce Encanto</h1>
+
+        <h2>Pasteles, postres y momentos llenos de dulzura</h2>
+
+        <h3>Desarrollado por: Dayana Marín Quinto</h3>
+
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav>
+
+        <a href="#inicio">Inicio</a>
+
+        <a href="#productos">Productos</a>
+
+        <a href="#contacto">Contacto</a>
+
+    </nav>
+
+    <!-- CUERPO DE LA PÁGINA -->
+
+    <main>
+
+        <section class="bienvenida" id="inicio">
+
+            <h2>¡Bienvenidos a Dulce Encanto!</h2>
+
+            <p>
+                Somos una pastelería dedicada a crear deliciosos
+                postres, pasteles y dulces para compartir momentos
+                especiales. Nuestro propósito es endulzar cada
+                ocasión con sabores únicos y mucho cariño.
+            </p>
+
+            <p>
+                Cada creación está elaborada con dedicación,
+                creatividad y los mejores ingredientes.
+            </p>
+
+        </section>
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+
+        <section id="productos">
+
+            <h2>♡ Nuestros productos ♡</h2>
+
+            <div class="productos">
+
+                <div class="producto">
+
+                    <h3>🎂 Pasteles</h3>
+
+                    <p>
+                        Deliciosos pasteles para cumpleaños
+                        y ocasiones especiales.
+                    </p>
+
+                </div>
+
+                <div class="producto">
+
+                    <h3>🧁 Cupcakes</h3>
+
+                    <p>
+                        Pequeños bocados dulces decorados
+                        con mucho amor.
+                    </p>
+
+                </div>
+
+                <div class="producto">
+
+                    <h3>🍓 Postres</h3>
+
+                    <p>
+                        Una variedad de postres para disfrutar
+                        en cualquier momento.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer id="contacto">
+
+        <p>© 2026 Dulce Encanto - Pastelería</p>
+
+        <p>Creado por Dayana Marín Quinto</p>
+
+        <p>Gracias por visitarnos ♡</p>
+
+    </footer>
+
+</body>
+
+</html>
